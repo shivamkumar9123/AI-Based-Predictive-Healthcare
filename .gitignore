@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.npm/
+
+# Environment & Secrets
+.env
+frontend/.env
+*.pem
+*.key
+*service-account*.json
+
+# Local Databases & Test Artifacts
+*.db
+*.sqlite
+*.sqlite3
+backend/tests/test_healthcare.db
+
+# OS & Logs
+.DS_Store
+*.log

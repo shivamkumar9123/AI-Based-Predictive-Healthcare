@@ -1,0 +1,293 @@
+{
+  "diabetes": {
+    "dataset": "diabetes",
+    "cleaning_summary": {
+      "rows": 768,
+      "positive_count": 268,
+      "negative_count": 500,
+      "zero_values_converted_to_nan": {
+        "glucose": 5,
+        "blood_pressure": 35,
+        "bmi": 11,
+        "insulin": 374
+      },
+      "missing_counts": {
+        "glucose": 5,
+        "blood_pressure": 35,
+        "bmi": 11,
+        "age": 0,
+        "insulin": 374,
+        "diabetes_pedigree_function": 0
+      },
+      "duplicates_removed": 0
+    },
+    "feature_statistics": {
+      "glucose": {
+        "count": 763.0,
+        "mean": 121.687,
+        "std": 30.536,
+        "min": 44.0,
+        "25%": 99.0,
+        "50%": 117.0,
+        "75%": 141.0,
+        "max": 199.0
+      },
+      "blood_pressure": {
+        "count": 733.0,
+        "mean": 72.405,
+        "std": 12.382,
+        "min": 24.0,
+        "25%": 64.0,
+        "50%": 72.0,
+        "75%": 80.0,
+        "max": 122.0
+      },
+      "bmi": {
+        "count": 757.0,
+        "mean": 32.457,
+        "std": 6.925,
+        "min": 18.2,
+        "25%": 27.5,
+        "50%": 32.3,
+        "75%": 36.6,
+        "max": 67.1
+      },
+      "age": {
+        "count": 768.0,
+        "mean": 33.241,
+        "std": 11.76,
+        "min": 21.0,
+        "25%": 24.0,
+        "50%": 29.0,
+        "75%": 41.0,
+        "max": 81.0
+      },
+      "insulin": {
+        "count": 394.0,
+        "mean": 155.548,
+        "std": 118.776,
+        "min": 14.0,
+        "25%": 76.25,
+        "50%": 125.0,
+        "75%": 190.0,
+        "max": 846.0
+      },
+      "diabetes_pedigree_function": {
+        "count": 768.0,
+        "mean": 0.472,
+        "std": 0.331,
+        "min": 0.078,
+        "25%": 0.244,
+        "50%": 0.372,
+        "75%": 0.626,
+        "max": 2.42
+      }
+    },
+    "target_correlation": {
+      "glucose": 0.4947,
+      "blood_pressure": 0.1706,
+      "bmi": 0.3137,
+      "age": 0.2384,
+      "insulin": 0.3035,
+      "diabetes_pedigree_function": 0.1738
+    },
+    "plots": {
+      "correlation": "diabetes_correlation.png",
+      "distributions": "diabetes_distributions.png"
+    }
+  },
+  "heart_disease": {
+    "dataset": "heart_disease",
+    "cleaning_summary": {
+      "rows": 303,
+      "positive_count": 139,
+      "negative_count": 164,
+      "missing_counts": {
+        "age": 0,
+        "gender": 0,
+        "cholesterol": 0,
+        "resting_bp": 0,
+        "max_heart_rate": 0,
+        "chest_pain_type": 0,
+        "fasting_blood_sugar": 0
+      },
+      "duplicates_removed": 0
+    },
+    "feature_statistics": {
+      "age": {
+        "count": 303.0,
+        "mean": 54.439,
+        "std": 9.039,
+        "min": 29.0,
+        "25%": 48.0,
+        "50%": 56.0,
+        "75%": 61.0,
+        "max": 77.0
+      },
+      "gender": {
+        "count": 303.0,
+        "mean": 0.68,
+        "std": 0.467,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 1.0,
+        "75%": 1.0,
+        "max": 1.0
+      },
+      "cholesterol": {
+        "count": 303.0,
+        "mean": 246.693,
+        "std": 51.777,
+        "min": 126.0,
+        "25%": 211.0,
+        "50%": 241.0,
+        "75%": 275.0,
+        "max": 564.0
+      },
+      "resting_bp": {
+        "count": 303.0,
+        "mean": 131.69,
+        "std": 17.6,
+        "min": 94.0,
+        "25%": 120.0,
+        "50%": 130.0,
+        "75%": 140.0,
+        "max": 200.0
+      },
+      "max_heart_rate": {
+        "count": 303.0,
+        "mean": 149.607,
+        "std": 22.875,
+        "min": 71.0,
+        "25%": 133.5,
+        "50%": 153.0,
+        "75%": 166.0,
+        "max": 202.0
+      },
+      "chest_pain_type": {
+        "count": 303.0,
+        "mean": 2.158,
+        "std": 0.96,
+        "min": 0.0,
+        "25%": 2.0,
+        "50%": 2.0,
+        "75%": 3.0,
+        "max": 3.0
+      },
+      "fasting_blood_sugar": {
+        "count": 303.0,
+        "mean": 0.149,
+        "std": 0.356,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      }
+    },
+    "target_correlation": {
+      "age": 0.2231,
+      "gender": 0.2768,
+      "cholesterol": 0.0852,
+      "resting_bp": 0.1508,
+      "max_heart_rate": -0.4172,
+      "chest_pain_type": 0.4144,
+      "fasting_blood_sugar": 0.0253
+    },
+    "plots": {
+      "correlation": "heart_disease_correlation.png",
+      "distributions": "heart_disease_distributions.png"
+    }
+  },
+  "kidney_disease": {
+    "dataset": "kidney_disease",
+    "cleaning_summary": {
+      "rows": 400,
+      "positive_count": 250,
+      "negative_count": 150,
+      "missing_counts": {
+        "blood_pressure": 12,
+        "blood_glucose": 44,
+        "serum_creatinine": 17,
+        "blood_urea": 19,
+        "hemoglobin": 52,
+        "albumin": 46
+      },
+      "duplicates_removed": 0
+    },
+    "feature_statistics": {
+      "blood_pressure": {
+        "count": 388.0,
+        "mean": 76.469,
+        "std": 13.684,
+        "min": 50.0,
+        "25%": 70.0,
+        "50%": 80.0,
+        "75%": 80.0,
+        "max": 180.0
+      },
+      "blood_glucose": {
+        "count": 356.0,
+        "mean": 148.037,
+        "std": 79.282,
+        "min": 22.0,
+        "25%": 99.0,
+        "50%": 121.0,
+        "75%": 163.0,
+        "max": 490.0
+      },
+      "serum_creatinine": {
+        "count": 383.0,
+        "mean": 3.072,
+        "std": 5.741,
+        "min": 0.4,
+        "25%": 0.9,
+        "50%": 1.3,
+        "75%": 2.8,
+        "max": 76.0
+      },
+      "blood_urea": {
+        "count": 381.0,
+        "mean": 57.426,
+        "std": 50.503,
+        "min": 1.5,
+        "25%": 27.0,
+        "50%": 42.0,
+        "75%": 66.0,
+        "max": 391.0
+      },
+      "hemoglobin": {
+        "count": 348.0,
+        "mean": 12.526,
+        "std": 2.913,
+        "min": 3.1,
+        "25%": 10.3,
+        "50%": 12.65,
+        "75%": 15.0,
+        "max": 17.8
+      },
+      "albumin": {
+        "count": 354.0,
+        "mean": 1.017,
+        "std": 1.353,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 2.0,
+        "max": 5.0
+      }
+    },
+    "target_correlation": {
+      "blood_pressure": 0.2941,
+      "blood_glucose": 0.4197,
+      "serum_creatinine": 0.3,
+      "blood_urea": 0.3806,
+      "hemoglobin": -0.7689,
+      "albumin": 0.6271
+    },
+    "plots": {
+      "correlation": "kidney_disease_correlation.png",
+      "distributions": "kidney_disease_distributions.png"
+    }
+  }
+}
